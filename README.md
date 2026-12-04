@@ -29,6 +29,9 @@ Welcome to my repository for the "Programming Through Problem Solving (PPS)"cour
 gcc assignment2.c -o assignment2
 ./assignment2
 ```
+### assignment1_a.c
+
+```c
 
 
 
