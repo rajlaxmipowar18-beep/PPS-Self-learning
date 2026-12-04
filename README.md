@@ -48,6 +48,7 @@ int main() {
 
     return 0;
 }
+
 ### assignment1_b.c
 
 ```c
