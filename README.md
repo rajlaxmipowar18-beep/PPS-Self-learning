@@ -14,9 +14,23 @@ Welcome to my repository for the "Programming Through Problem Solving (PPS)"cour
 - **Github:**https://github.com/rajlaxmipowar18-beep/PPS-Self-learning
 
 
-## 🗂️ Repository Structure
+## 🗂️Repository Structure
 
-- ‘assignment1_a.c' - Syntax error fix (missing '¡' and &)
+- `assignment1_a.c` - Syntax error fix (missing ; and &)
+- `assignment1_b.c` - Logical error fix (= vs >=)
+- `assignment1_c.c` - Infinite loop fix (count++ → count--)
+- `assignment2.c` - Basic File I/O (Write & Read)
+- `assignment3.c` - Multiple Student Records Handling via Loops
+- `assignment5.c` - AI-commented version of Assignment 3
+
+## ▶️ How to Run
+
+```bash
+gcc assignment2.c -o assignment2
+./assignment2
+```
+
+
 
 
  
