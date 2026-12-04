@@ -11,9 +11,12 @@ Welcome to my repository for the "Programming Through Problem Solving (PPS)"cour
 - **Branch/Department:** Computer Science Engineering (B-Tech)
 - **Division:** A
 - **Academic Year:** 2026-2027
+- **Github:**
 
 
 ## 🗂️ Repository Structure
+
+- ‘assignment1_a.c' - Syntax error fix (missing '¡' and &)
 
 
  
